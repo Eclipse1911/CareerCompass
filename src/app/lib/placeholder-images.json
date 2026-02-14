@@ -1,0 +1,16 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-image",
+      "description": "Professional career growth and mentorship",
+      "imageUrl": "https://picsum.photos/seed/career-hero/1200/600",
+      "imageHint": "career mentorship professional"
+    },
+    {
+      "id": "dashboard-placeholder",
+      "description": "Abstract technology and data visualization",
+      "imageUrl": "https://picsum.photos/seed/tech-data/800/600",
+      "imageHint": "technology data visualization"
+    }
+  ]
+}
