@@ -1,3 +1,16 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-image",
+      "description": "Professional career growth and mentorship",
+      "imageUrl": "https://images.unsplash.com/photo-1758685845906-6f705cde4fb7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjYXJlZXIlMjBtZW50b3JzaGlwJTIwcHJvZmVzc2lvbmFsfGVufDB8fHx8MTc3MTExMDA2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "career mentorship professional"
+    },
+    {
+      "id": "dashboard-placeholder",
+      "description": "Abstract technology and data visualization",
+      "imageUrl": "https://images.unsplash.com/photo-1762279388957-c6ed514d3353?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0ZWNobm9sb2d5JTIwZGF0YSUyMHZpc3VhbGl6YXRpb258ZW58MHx8fHwxNzcxMTEwMDU5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "technology data visualization"
+    }
+  ]
 }

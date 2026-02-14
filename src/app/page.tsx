@@ -69,15 +69,22 @@ export default function Home() {
               </div>
               <div className="relative group">
                 <div className="absolute -inset-1 bg-gradient-to-r from-primary to-secondary rounded-2xl blur opacity-25 group-hover:opacity-40 transition duration-1000"></div>
-                <div className="relative bg-white rounded-2xl overflow-hidden shadow-2xl">
-                  <Image
-                    alt="Career Mentorship"
-                    className="object-cover w-full h-full"
-                    src={heroImage?.imageUrl || ""}
-                    width={600}
-                    height={400}
-                    data-ai-hint="career mentorship"
-                  />
+                <div className="relative bg-white rounded-2xl overflow-hidden shadow-2xl aspect-[3/2]">
+                  {heroImage?.imageUrl ? (
+                    <Image
+                      alt="Career Mentorship"
+                      className="object-cover w-full h-full"
+                      src={heroImage.imageUrl}
+                      width={600}
+                      height={400}
+                      data-ai-hint="career mentorship"
+                      priority
+                    />
+                  ) : (
+                    <div className="w-full h-full bg-slate-100 flex items-center justify-center">
+                      <Compass className="h-12 w-12 text-slate-300" />
+                    </div>
+                  )}
                 </div>
               </div>
             </div>
